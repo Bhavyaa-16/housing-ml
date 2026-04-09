@@ -6,4 +6,11 @@ def preprocess_data(df):
     # Encode categorical
     df = pd.get_dummies(df, columns=['Sex', 'Embarked'], drop_first=True)
 
+    df['Fare'].fillna(df['Fare'].mean(), inplace=True)
+
+# Drop unnecessary columns
+df.drop(['Cabin'], axis=1, inplace=True)
+
+    
+
     return df

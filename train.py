@@ -11,3 +11,7 @@ def train_model(df):
     model.fit(X_train, y_train)
 
     return model, X_test, y_test
+from sklearn.tree import DecisionTreeClassifier
+
+model = DecisionTreeClassifier()
+model.fit(X_train, y_train)
